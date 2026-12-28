@@ -1,1032 +1,257 @@
-<!DOCTYPE html>
-<html lang="pt-BR" class="no-js">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-  <script>document.documentElement.classList.remove('no-js');</script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dra. Marcela Sobieray</title>
-  <meta name="description" content="Clínica especializada em tricologia. Consultas, tratamento da queda de cabelo, terapias injetáveis e procedimentos capilares com a Dra. Helena Marchetti.">
-
-  <!-- Fonts -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#EBDCF3">
+  <meta name="description" content="Dra. Marcella Sobieray — médica com atuação em saúde capilar e tricologia em Londrina, Paraná. Conheça a consulta e os cuidados com cabelos e couro cabeludo.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dra. Marcella Sobieray | Tempo é cabelo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/style.css">  
-  <link rel="stylesheet" href="css/header.css">
-  <link rel="stylesheet" href="css/responsive.css">
-  <link rel="stylesheet" href="css/hero.css">
-  <link rel="stylesheet" href="css/about.css">
-  <link rel="stylesheet" href="css/doctor.css">
-  <link rel="stylesheet" href="css/tratamentos.css">
-  <link rel="stylesheet" href="css/results.css">
-  <link rel="stylesheet" href="css/depoimentos.css">
-  <link rel="stylesheet" href="css/localizacao.css">
-  <link rel="stylesheet" href="css/cta-final.css">
-  <link rel="stylesheet" href="css/footer.css">
-
-
-
-  
-
-
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles-v6.css">
+  <script src="script-v6.js" defer></script>
 </head>
 <body>
-  <header class="header">
-
-    <div class="container">
-
-        <nav class="navbar">
-
-            <a href="#" class="logo">
-                <img src="img/LOGO_MARCELLA SOBIERAY_HORIZONTAL.png" alt="Marcella Sobieray">
-            </a>
-
-            <ul class="nav-menu">
-
-                <li><a href="#inicio">Início</a></li>
-                <li><a href="#clinica">A Clínica</a></li>
-                <li><a href="#tratamentos">Tratamentos</a></li>
-                <li><a href="#resultados">Resultados</a></li>
-                <li><a href="#contato">Contato</a></li>
-
-                <li class="mobile-cta">
-                    <a href="#">Agendar Consulta</a>
-                </li>
-
-            </ul>
-
-            <a href="#" class="btn-header">
-                Agendar Consulta
-            </a>
-
-            <button class="menu-toggle" aria-label="Abrir Menu">
-
-                <span></span>
-                <span></span>
-                <span></span>
-
-            </button>
-
-        </nav>
-
-    </div>
-
+<a href="#main" class="skip">Ir para o conteúdo</a>
+<header class="header" id="header">
+  <div class="nav-inner">
+    <a class="brand" href="#inicio" aria-label="Dra. Marcella Sobieray — início"><img src="assets/logo.png" width="175" height="80" alt="Dra. Marcella Sobieray"></a>
+    <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false"><span class="menu-icon"><i></i><i></i></span><span class="sr-only">Abrir menu</span></button>
+    <nav id="nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre mim</a><a href="#tecnologia">Tecnologia</a><a href="#tratamentos">Saúde capilar</a><a href="#consulta">A consulta</a><a href="#resultados">Resultados</a><a href="#depoimentos">Depoimentos</a>
+      <a class="nav-mobile-booking" href="#contato">Agendamento</a>
+    </nav>
+    <a href="#contato" class="nav-cta">Agendar consulta</a>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
 </header>
-
-<div class="menu-overlay"></div>
-
-<section class="hero" id="inicio">
-
-    <div class="container hero-grid">
-
-        <div class="hero-content">
-
-            <span class="hero-tag">
-                Especialista em Tricologia
-            </span>
-
-            <h1>
-                Cuidado especializado para a saúde dos seus cabelos e couro cabeludo.
-            </h1>
-
-            <p>
-                Diagnóstico preciso, tratamentos personalizados e tecnologia de ponta para restaurar a saúde capilar.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#" class="btn-primary">
-                    Agendar Consulta
-                </a>
-
-                <a href="#" class="btn-secondary">
-                    Conheça os Tratamentos
-                </a>
-
-            </div>
-
-            <ul class="hero-benefits">
-
-                <li>Atendimento Humanizado</li>
-                <li>Tecnologia Avançada</li>
-                <li>Tratamentos Personalizados</li>
-
-            </ul>
-
+<main id="main">
+  <section id="inicio" class="hero hero-editorial" aria-labelledby="hero-title">
+    <div class="hero-layout">
+      <div class="hero-copy">
+        <div class="hero-inner">
+          <p class="eyebrow hero-anim"><span></span> Saúde capilar e tricologia</p>
+          <h1 id="hero-title" class="hero-anim">Tempo é <em>cabelo.</em></h1>
+          <p class="hero-description hero-anim">Ciência, tecnologia e cuidado individualizado para a saúde dos seus cabelos.</p>
+          <div class="hero-actions hero-anim"><a href="#contato" class="btn">Agendar consulta</a><a href="#consulta" class="text-link">Conheça a consulta</a></div>
+          <button type="button" class="motion-enable" hidden>Ativar animações</button>
         </div>
-
-        <div class="hero-image">
-
-            <div class="hero-bg"></div>
-
-            <img src="img/marcela_hero3-removebg-preview.png" alt="Marcella Sobieray">
-
-        </div>
-
+      </div>
+      <figure class="editorial-portrait">
+        <div class="portrait-aura" aria-hidden="true"></div>
+        <div class="portrait-outline" aria-hidden="true"></div>
+        <div class="hero-photo photo"><img src="assets/hero.jpg" alt="Retrato da Dra. Marcella Sobieray em vestuário lilás" width="1365" height="2048" fetchpriority="high"></div>
+        <figcaption class="image-credit"><span class="caption-name">Dra. Marcella Sobieray</span><span class="caption-crm">CRM-PR 56719 · Londrina, PR</span></figcaption>
+      </figure>
     </div>
-
-</section>
-
-<section class="about" id="clinica">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>POR QUE ESCOLHER</span>
-
-            <h2>
-                Um cuidado completo para sua saúde capilar.
-            </h2>
-
-            <p>
-
-                A união entre ciência, tecnologia e atendimento humanizado proporciona tratamentos personalizados para cada paciente.
-
-            </p>
-
-        </div>
-
-        <div class="about-grid">
-
-            <article class="about-card">
-
-                <div class="icon">
-
-                    <img src="img/icon-diagnostico.png"  alt="Diagnóstico preciso">
-
-                </div>
-
-                <h3>Diagnóstico Preciso</h3>
-
-                <p>
-                    Avaliação detalhada para identificar as causas da queda capilar.
-                </p>
-
-            </article>
-
-            <article class="about-card">
-
-                <div class="icon">
-
-                    <img src="img/icon-hair.png"  alt="Diagnóstico preciso">
-
-                </div>
-
-                <h3>Especialização</h3>
-
-                <p>
-                    Atendimento focado exclusivamente em tricologia clínica.
-                </p>
-
-            </article>
-
-            <article class="about-card">
-
-                <div class="icon">
-
-                    <img src="img/icon-personalizado.png"  alt="Diagnóstico preciso">
-
-                </div>
-
-                <h3>Tratamentos Personalizados</h3>
-
-                <p>
-                    Protocolos exclusivos desenvolvidos para cada necessidade.
-
-                </p>
-
-            </article>
-
-            <article class="about-card">
-
-                <div class="icon">
-
-                    <img src="img/icon-human.png"  alt="Diagnóstico preciso">
-
-                </div>
-
-                <h3>Atendimento Humanizado</h3>
-
-                <p>
-
-                    Cuidado próximo, acolhedor e focado em resultados duradouros.
-
-                </p>
-
-            </article>
-
-        </div>
-
+    <a class="explore" href="#manifesto"><span class="scroll-track"><i></i></span> Conheça minha abordagem</a>
+  </section>
+  <section id="manifesto" class="manifesto section-space">
+    <div class="manifesto-content" data-stagger>
+      <span class="accent-line reveal" aria-hidden="true"></span>
+      <h2 class="reveal">Cada cabelo tem uma história.<br><em>Entender a sua é o primeiro passo.</em></h2>
+      <p class="reveal">Mais do que tratar os fios, importa compreender o que está por trás das mudanças no seu cabelo e no couro cabeludo.</p>
     </div>
-
-</section>
-
-<section class="doctor" id="clinica">
-
-    <div class="container doctor-grid">
-
-
-        <div class="doctor-image">
-
-            <div class="doctor-frame"></div>
-
-            <img 
-            src="img/marcela_hero2.JPG"
-            alt="Dra. Marcella Sobieray">
-
-        </div>
-
-
-
-        <div class="doctor-content">
-
-
-            <span class="section-label">
-                SOBRE A DOUTORA
-            </span>
-
-
-            <h2>
-                Dra. Marcella Sobieray
-            </h2>
-
-
-            <div class="doctor-line"></div>
-
-
-            <h3>
-                Especialista em tricologia e saúde capilar
-            </h3>
-
-
-            <p>
-
-                Minha missão é transformar a relação das pessoas com seus cabelos através de um olhar médico, científico e individualizado.
-
-            </p>
-
-
-            <p>
-
-                Cada paciente recebe uma avaliação completa para compreender as causas das alterações capilares e construir um plano de tratamento personalizado.
-
-            </p>
-
-
-
-            <ul class="doctor-info">
-
-                <li>
-                    Formação médica especializada
-                </li>
-
-                <li>
-                    Atendimento personalizado
-                </li>
-
-                <li>
-                    Protocolos baseados em ciência
-                </li>
-
-            </ul>
-
-
-            <a href="#" class="doctor-btn">
-
-                Conheça minha trajetória
-
-            </a>
-
-
-        </div>
-
-
+  </section>
+  <section id="sobre" class="about section-space editorial-section">
+    <div class="wrap editorial-split about-grid">
+      <figure class="editorial-frame frame-authority reveal" data-enter="left">
+        <div class="frame-accent" aria-hidden="true"></div>
+        <div class="frame-photo photo"><img src="assets/IMG_9015.webp" alt="Dra. Marcella Sobieray em retrato profissional destacando seus cabelos" width="1365" height="2048" loading="lazy"></div>
+      </figure>
+      <div class="about-copy editorial-copy" data-stagger>
+        <p class="eyebrow reveal">Prazer, Marcella.</p>
+        <h2 class="reveal">Medicina que começa<br>pela <em>escuta.</em></h2>
+        <p class="lead reveal">Acredito que a saúde dos cabelos vai muito além da estética.</p>
+        <p class="reveal">Meu trabalho é investigar as causas das alterações capilares, ouvir as suas preocupações e construir um plano de cuidado que faça sentido para você.</p>
+        <div class="doctor-sign reveal"><span>Dra. Marcella Sobieray</span><small>Médica com atuação em saúde capilar e tricologia<br>CRM-PR 56719</small></div>
+      </div>
     </div>
-
-
-</section>
-
-<section class="treatments" id="tratamentos">
-
-<div class="container">
-
-
-<div class="section-title">
-
-<span>
-TRATAMENTOS
-</span>
-
-<h2>
-Soluções personalizadas para cada necessidade capilar.
-</h2>
-
-<p>
-Protocolos médicos desenvolvidos individualmente para cada paciente.
-</p>
-
+  </section>
+  <section class="hair-editorial section-space editorial-section" id="cuidado" aria-labelledby="hair-title">
+    <div class="wrap hair-layout">
+      <div class="hair-copy" data-stagger>
+        <p class="eyebrow reveal">Um cuidado que vai além dos fios</p>
+        <h2 class="reveal" id="hair-title">A beleza começa<br><em>na saúde.</em></h2>
+        <p class="reveal">O cabelo carrega a nossa identidade. Cuidar dele é olhar para a raiz, respeitar sua história e compreender o que cada fio revela sobre você.</p>
+      </div>
+      <div class="hair-composition" data-stagger>
+        <figure class="hair-frame hair-frame-first reveal" data-enter="left">
+          <div class="hair-crop hair-crop-lilas">
+            <img src="assets/IMG_8593.webp" width="1365" height="2048" loading="lazy" alt="Dra. Marcella com os cabelos em movimento">
+          </div>
+        </figure>
+        <figure class="hair-frame hair-frame-second reveal" data-enter="right">
+          <div class="hair-crop hair-crop-editorial">
+            <img src="assets/IMG_8601.webp" width="1365" height="2048" loading="lazy" alt="Dra. Marcella mostrando o comprimento e a textura dos cabelos">
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+  <section id="tecnologia" class="technology section-space editorial-section">
+    <div class="wrap tech-heading" data-stagger>
+      <div><p class="eyebrow reveal">Ciência e tecnologia</p><h2 class="reveal">Um olhar <em>mais profundo.</em></h2></div>
+      <p class="reveal">Recursos que auxiliam a investigação, ajudam a compreender as alterações capilares e orientam decisões individualizadas.</p>
+    </div>
+    <div class="wrap tech-grid">
+      <div class="tech-control">
+        <div class="tech-items" role="tablist" aria-label="Recursos clínicos" aria-orientation="vertical" data-stagger>
+          <button class="tech-tab active reveal" id="tab-trico" role="tab" type="button" aria-selected="true" aria-controls="tech-panel" data-tech="0"><span>Tricoscopia digital</span><span class="plus" aria-hidden="true">−</span></button>
+          <button class="tech-tab reveal" id="tab-led" role="tab" type="button" aria-selected="false" aria-controls="tech-panel" tabindex="-1" data-tech="1"><span>LEDterapia</span><span class="plus" aria-hidden="true">+</span></button>
+          <button class="tech-tab reveal" id="tab-meso" role="tab" type="button" aria-selected="false" aria-controls="tech-panel" tabindex="-1" data-tech="2"><span>Mesoterapia</span><span class="plus" aria-hidden="true">+</span></button>
+          <button class="tech-tab reveal" id="tab-mmp" role="tab" type="button" aria-selected="false" aria-controls="tech-panel" tabindex="-1" data-tech="3"><span>MMP</span><span class="plus" aria-hidden="true">+</span></button>
+        </div>
+      </div>
+      <div id="tech-panel" class="tech-panel editorial-panel reveal" data-enter="right" role="tabpanel" aria-labelledby="tab-trico" tabindex="0">
+        <div class="panel-ornament" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="tech-content">
+          <span class="panel-accent" aria-hidden="true"></span>
+          <h3 id="tech-title">Tricoscopia digital</h3>
+          <p class="tech-panel-text">A avaliação ampliada dos fios e do couro cabeludo auxilia a investigação de alterações capilares e o acompanhamento da evolução clínica.</p>
+          <p class="tech-note">A indicação de exames e procedimentos depende da avaliação médica individual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="tratamentos" class="care section-space editorial-section">
+    <div class="wrap care-grid">
+      <div class="care-intro editorial-copy" data-stagger>
+        <p class="eyebrow reveal">Saúde capilar</p>
+        <h2 class="reveal">Como posso<br><em>ajudar você?</em></h2>
+        <p class="reveal">Entender a causa é parte essencial do cuidado com os cabelos. Conheça algumas das queixas que podem ser investigadas na consulta.</p>
+        <a class="text-link reveal" href="#contato">Agendar uma avaliação</a>
+        <figure class="care-detail reveal" data-enter="left">
+          <img src="assets/IMG_9007.webp" width="1365" height="2048" loading="lazy" alt="Retrato aproximado da Dra. Marcella mostrando a textura dos fios">
+        </figure>
+      </div>
+      <div class="accordion" data-stagger>
+        <details class="reveal" open><summary>Queda capilar<span></span></summary><div class="answer"><p>Queda excessiva ou persistente pode estar associada a diferentes fatores. A avaliação médica considera a história, os hábitos e o exame do couro cabeludo para orientar a investigação.</p></div></details>
+        <details class="reveal"><summary>Alopecias e calvície<span></span></summary><div class="answer"><p>Existem diferentes tipos de alopecia, com características e necessidades distintas. Identificar o quadro é fundamental para orientar as possibilidades de cuidado.</p></div></details>
+        <details class="reveal"><summary>Afinamento dos fios<span></span></summary><div class="answer"><p>Alterações de densidade e espessura dos fios merecem atenção. O acompanhamento clínico permite avaliar a evolução e definir estratégias individualizadas.</p></div></details>
+        <details class="reveal"><summary>Alterações do couro cabeludo<span></span></summary><div class="answer"><p>Coceira, descamação, sensibilidade e outras alterações podem indicar a necessidade de investigação. Cada caso deve ser avaliado para orientar a conduta adequada.</p></div></details>
+      </div>
+    </div>
+  </section>
+  <section id="consulta" class="experience section-space editorial-section">
+    <div class="wrap experience-heading" data-stagger>
+      <p class="eyebrow reveal">A experiência da consulta</p>
+      <h2 class="reveal">Tempo para <em>cuidar de você.</em></h2>
+      <p class="reveal">Uma consulta construída em torno da sua história, não de um protocolo pronto.</p>
+    </div>
+    <div class="wrap experience-grid">
+      <div class="steps" data-stagger>
+        <article class="reveal"><div class="step-num">01</div><div><h3>Escuta</h3><p>Conversamos sobre suas preocupações, hábitos, histórico e expectativas.</p></div></article>
+        <article class="reveal"><div class="step-num">02</div><div><h3>Investigação</h3><p>Avaliação dos fios e do couro cabeludo, com exames quando indicados.</p></div></article>
+        <article class="reveal"><div class="step-num">03</div><div><h3>Plano de cuidado</h3><p>Orientações e estratégias individualizadas, de acordo com a sua avaliação.</p></div></article>
+        <article class="reveal"><div class="step-num">04</div><div><h3>Acompanhamento</h3><p>Reavaliação clínica e ajustes nas condutas sempre que necessário.</p></div></article>
+      </div>
+      <figure class="editorial-frame frame-experience reveal" data-enter="right">
+        <div class="frame-accent" aria-hidden="true"></div>
+        <div class="frame-photo photo"><img src="assets/consulta.jpg" alt="Dra. Marcella Sobieray sentada em poltrona" width="1365" height="2048" loading="lazy"></div>
+      </figure>
+    </div>
+  </section>
+  <section id="resultados" class="results editorial-section section-space">
+    <div class="wrap results-layout">
+      <div class="results-copy editorial-copy" data-stagger>
+        <p class="eyebrow reveal">Evolução clínica</p>
+        <h2 class="reveal">Histórias de transformação e <em>recuperação da saúde capilar.</em></h2>
+        <p class="reveal">Cada tratamento é único. A evolução dos fios e do couro cabeludo é acompanhada ao longo do cuidado, considerando a resposta individual de cada paciente.</p>
+        <p class="results-note reveal">Imagens clínicas serão adicionadas após seleção, autorização e validação médica. Os resultados podem variar.</p>
+      </div>
+      <div class="case-comparison">
+        <div class="case-photos" data-stagger>
+          <div class="case-frame reveal">
+            <div class="case-slot"><span class="case-slot-marker" aria-hidden="true"></span><span>Imagem a inserir</span></div>
+            <span class="case-caption">Antes</span>
+          </div>
+          <div class="case-frame reveal">
+            <div class="case-slot"><span class="case-slot-marker" aria-hidden="true"></span><span>Imagem a inserir</span></div>
+            <span class="case-caption">Depois</span>
+          </div>
+        </div>
+        <p class="case-note reveal">Espaço reservado para casos clínicos documentados.</p>
+      </div>
+    </div>
+  </section>
+  <section id="depoimentos" class="reviews editorial-section section-space">
+    <div class="wrap reviews-layout">
+      <div class="reviews-heading" data-stagger>
+        <p class="eyebrow reveal">Experiência de quem foi atendido</p>
+        <h2 class="reveal">A confiança de quem viveu <em>essa transformação.</em></h2>
+        <p class="reviews-description reveal">Histórias de acolhimento, escuta e cuidado em cada etapa.</p>
+        <p class="demo-disclaimer reveal">Conteúdo ilustrativo para apresentação. Avaliações reais serão incluídas na versão definitiva.</p>
+      </div>
+      <div class="testimonial-carousel reveal" data-enter="right" aria-roledescription="carrossel" aria-label="Exemplos ilustrativos de depoimentos">
+        <div class="review-track" tabindex="0" aria-label="Depoimentos demonstrativos">
+          <article class="testimonial-card">
+            <span class="sample-label">Prévia de depoimento</span>
+            <span class="review-stars" aria-label="Cinco estrelas ilustrativas">★★★★★</span>
+            <blockquote>“Me senti ouvida desde o primeiro momento. Gostei da maneira como cada etapa da consulta foi explicada com tanto cuidado.”</blockquote>
+            <p class="review-byline">Depoimento ilustrativo · Consulta</p>
+          </article>
+          <article class="testimonial-card">
+            <span class="sample-label">Prévia de depoimento</span>
+            <span class="review-stars" aria-label="Cinco estrelas ilustrativas">★★★★★</span>
+            <blockquote>“O que mais me marcou foi a atenção aos detalhes e o tempo dedicado a entender a minha história.”</blockquote>
+            <p class="review-byline">Depoimento ilustrativo · Acolhimento</p>
+          </article>
+          <article class="testimonial-card">
+            <span class="sample-label">Prévia de depoimento</span>
+            <span class="review-stars" aria-label="Cinco estrelas ilustrativas">★★★★★</span>
+            <blockquote>“Saí da consulta entendendo melhor os próximos passos do meu cuidado capilar. A abordagem foi muito clara e humana.”</blockquote>
+            <p class="review-byline">Depoimento ilustrativo · Cuidado</p>
+          </article>
+        </div>
+        <div class="review-controls">
+          <button type="button" class="review-prev" aria-label="Depoimento anterior">Anterior</button>
+          <span class="review-position" aria-live="polite">1 de 3</span>
+          <button type="button" class="review-next" aria-label="Próximo depoimento">Próximo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contato" class="contact editorial-section section-space">
+    <div class="wrap editorial-split contact-grid">
+      <figure class="editorial-frame frame-contact reveal" data-enter="left">
+        <div class="frame-accent" aria-hidden="true"></div>
+        <div class="frame-photo photo"><img src="assets/acolhimento.jpg" alt="Dra. Marcella Sobieray sorrindo com os cabelos soltos" width="1365" height="2048" loading="lazy"></div>
+      </figure>
+      <div class="contact-copy editorial-copy" data-stagger>
+        <p class="eyebrow reveal">Vamos conversar</p>
+        <h2 class="reveal">O primeiro passo é<br><em>cuidar de você.</em></h2>
+        <p class="reveal">Agende sua avaliação e descubra o que seus cabelos podem estar dizendo sobre a sua saúde.</p>
+        <button type="button" class="btn reveal booking-trigger">Consultar disponibilidade</button>
+        <div class="contact-info reveal">
+          <div><small>Atendimento presencial</small><p>Londrina, Paraná</p></div>
+          <div><small>WhatsApp · demonstração</small><p>(43) 90000-0000</p></div>
+        </div>
+        <p class="fine-print reveal">O endereço e os horários devem ser confirmados no momento do agendamento.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<div class="mobile-booking" aria-hidden="true" inert>
+  <a href="#contato" class="mobile-booking-link">Agendar consulta</a>
 </div>
-
-
-
-<div class="treatments-list">
-
-
-<article class="treatment-item">
-
-
-<button class="treatment-header">
-
-<span>Alopecia</span>
-
-<strong>+</strong>
-
+<button type="button" class="whatsapp-fab booking-trigger" aria-label="WhatsApp para agendamento" title="WhatsApp para agendamento">
+  <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3a12.6 12.6 0 0 0-10.8 19.1L3.5 29l7-1.8A12.8 12.8 0 1 0 16 3Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M12.1 9.2c-.7-.3-1.4-.2-1.9.4-.9 1-1.4 2.4-.7 4.2 1.4 3.6 4.7 6.9 8.4 8.2 1.8.7 3.2.1 4.1-.8.6-.5.8-1.3.4-1.9l-2.8-1.5c-.5-.3-.9-.1-1.2.3l-.9 1.1c-2.1-.7-4.2-2.7-5-4.8l1.1-.9c.4-.3.6-.7.3-1.2l-1.8-3.1Z" fill="currentColor"/></svg>
 </button>
-
-
-<div class="treatment-body">
-
-
-<img src="img/tratamentos/alopecia.webp">
-
-
-<div>
-
-<h3>
-Alopecia
-</h3>
-
-
-<p>
-Tratamentos personalizados para diferentes tipos de alopecia, buscando recuperar densidade e saúde dos fios.
-</p>
-
-
-<a href="#">
-Agendar avaliação
-</a>
-
-
-</div>
-
-
-</div>
-
-
-</article>
-
-
-
-
-
-<article class="treatment-item">
-
-
-<button class="treatment-header">
-
-<span>Queda Capilar</span>
-
-<strong>+</strong>
-
-</button>
-
-
-<div class="treatment-body">
-
-
-<img src="img/tratamentos/queda.webp">
-
-
-<div>
-
-<h3>
-Queda Capilar
-</h3>
-
-
-<p>
-Investigação completa das causas da queda e protocolos personalizados.
-</p>
-
-
-<a href="#">
-Agendar avaliação
-</a>
-
-
-</div>
-
-
-</div>
-
-
-</article>
-
-
-
-
-
-<article class="treatment-item">
-
-
-<button class="treatment-header">
-
-<span>Dermatites</span>
-
-<strong>+</strong>
-
-</button>
-
-
-<div class="treatment-body">
-
-
-<img src="img/tratamentos/dermatite.webp">
-
-
-<div>
-
-<h3>
-Dermatites
-</h3>
-
-
-<p>
-Tratamento das alterações do couro cabeludo com acompanhamento médico.
-</p>
-
-
-<a href="#">
-Agendar avaliação
-</a>
-
-
-</div>
-
-
-</div>
-
-
-</article>
-
-
-
-
-
-<article class="treatment-item">
-
-
-<button class="treatment-header">
-
-<span>Microagulhamento</span>
-
-<strong>+</strong>
-
-</button>
-
-
-<div class="treatment-body">
-
-
-<img src="img/tratamentos/microagulhamento.webp">
-
-
-<div>
-
-<h3>
-Microagulhamento
-</h3>
-
-
-<p>
-Técnica utilizada como parte de protocolos de estímulo capilar.
-</p>
-
-
-<a href="#">
-Agendar avaliação
-</a>
-
-
-</div>
-
-
-</div>
-
-
-</article>
-
-
-</div>
-
-
-</div>
-
-</section>
-
-<section class="results" id="resultados">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>RESULTADOS REAIS</span>
-
-            <h2>
-                Histórias de transformação e recuperação da saúde capilar.
-            </h2>
-
-            <p>
-
-                Cada tratamento é único. Conheça alguns casos acompanhados pela Dra. Marcella Sobieray.
-
-            </p>
-
-        </div>
-
-
-        <div class="results-card">
-
-
-            <button class="result-arrow prev">
-
-                &#10094;
-
-            </button>
-
-
-            <div class="results-images">
-
-
-                <div class="result-image">
-
-                    <span class="badge">
-
-                        Antes
-
-                    </span>
-
-                    <img
-                        id="before-image"
-                        src="img/marcela_hero.JPG"
-                        alt="Antes">
-
-                </div>
-
-
-
-                <div class="result-image">
-
-                    <span class="badge">
-
-                        Depois
-
-                    </span>
-
-                    <img
-                        id="after-image"
-                        src="img/marcela_hero2.JPG"
-                        alt="Depois">
-
-                </div>
-
-
-            </div>
-
-
-
-            <button class="result-arrow next">
-
-                &#10095;
-
-            </button>
-
-
-
-        </div>
-
-
-
-        <div class="result-info">
-
-
-            <span id="result-category">
-
-                Alopecia Androgenética
-
-            </span>
-
-
-            <h3 id="result-title">
-
-                Recuperação da densidade capilar após 6 meses
-
-            </h3>
-
-
-            <p id="result-description">
-
-                Após uma avaliação completa, foi desenvolvido um protocolo individualizado visando estimular o crescimento capilar e controlar a progressão da alopecia.
-
-            </p>
-
-
-        </div>
-
-
-
-        <div class="result-pagination">
-
-            <button class="active"></button>
-
-            <button></button>
-
-            <button></button>
-
-            <button></button>
-
-        </div>
-
-    </div>
-
-</section>
-
-<section class="testimonials" id="depoimentos">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>DEPOIMENTOS</span>
-
-            <h2>
-                A confiança de quem viveu essa transformação.
-            </h2>
-
-            <p>
-                Cada relato representa uma experiência real de pacientes que confiaram no nosso cuidado e acompanhamento especializado.
-            </p>
-
-        </div>
-
-        <div class="testimonial-wrapper">
-
-            <!-- Botão anterior -->
-
-            <button class="testimonial-arrow prev" aria-label="Depoimento anterior">
-
-                &#10094;
-
-            </button>
-
-            <!-- Card -->
-
-            <div class="testimonial-card">
-
-                <div class="quote-icon">
-
-                    "
-
-                </div>
-
-                <div class="testimonial-stars">
-
-                    ★★★★★
-
-                </div>
-
-                <p id="testimonial-text">
-
-                    Desde a primeira consulta me senti acolhida. O tratamento foi conduzido com muito cuidado e hoje minha autoestima voltou junto com meus cabelos.
-
-                </p>
-
-                <div class="testimonial-author">
-
-                    <h4 id="testimonial-name">
-
-                        Ana Paula S.
-
-                    </h4>
-
-                    <span id="testimonial-location">
-
-                        Londrina • PR
-
-                    </span>
-
-                </div>
-
-            </div>
-
-            <!-- Botão próximo -->
-
-            <button class="testimonial-arrow next" aria-label="Próximo depoimento">
-
-                &#10095;
-
-            </button>
-
-        </div>
-
-        <!-- Paginação -->
-
-        <div class="testimonial-pagination">
-
-            <button class="active"></button>
-
-            <button></button>
-
-            <button></button>
-
-            <button></button>
-
-        </div>
-
-    </div>
-
-</section>
-
-<section class="location" id="contato">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>COMO CHEGAR</span>
-
-            <h2>
-                Estamos prontas para receber você.
-            </h2>
-
-            <p>
-                Para evitar erros na rota, recomendamos utilizar o botão abaixo para abrir a localização correta da clínica diretamente no Google Maps.
-            </p>
-
-        </div>
-
-        <div class="location-content">
-
-            <!-- MAPA -->
-
-            <div class="location-map">
-
-                <iframe
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d228.9855609240285!2d-51.1634763819358!3d-23.324139509551173!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94eb437ce369357d%3A0xe542d9c2fbec44a5!2sDentista%20Dra.%20Nat%C3%A1lia%20Antunes!5e0!3m2!1spt-BR!2sbr!4v1785090842891!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-                </iframe>
-
-            </div>
-
-            <!-- INFORMAÇÕES -->
-
-            <div class="location-info">
-
-                <div class="info-card">
-
-                    <img src="img/icons/location.png" alt="Endereço">
-
-                    <div>
-
-                        <h3>Endereço</h3>
-
-                        <p>
-
-                            R. Júlio Estrela Moreira, 1190<br>
-                            Canaã, Londrina - PR<br>
-                            CEP: 86015-070
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="info-card">
-
-                    <img src="img/icons/phone.png" alt="Telefone">
-
-                    <div>
-
-                        <h3>Telefone</h3>
-
-                        <p>
-
-                            (43) XXXX-XXXX
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="info-card">
-
-                    <img src="img/icons/clock.png" alt="Horário">
-
-                    <div>
-
-                        <h3>Horário de Atendimento</h3>
-
-                        <p>
-
-                            Segunda à Sexta<br>
-                            08h às 18h
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-                <div class="location-buttons">
-
-                    <a href="#" class="btn-whatsapp">
-
-                        <img src="img/icons/whatsapp.png" alt="WhatsApp">
-
-                        Agendar pelo WhatsApp
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<section class="cta-final">
-
-    <div class="container">
-
-        <div class="cta-content">
-
-            <span class="cta-subtitle">
-
-                CUIDE DA SUA SAÚDE CAPILAR
-
-            </span>
-
-            <h2>
-
-                Seu cabelo merece um cuidado especializado e personalizado.
-
-            </h2>
-
-            <p>
-
-                Cada tratamento é planejado de forma individual, respeitando as necessidades de cada paciente. Agende sua consulta e dê o primeiro passo para recuperar a saúde dos seus cabelos e a sua autoestima.
-
-            </p>
-
-            <div class="cta-buttons">
-
-                <a href="#" class="btn-primary">
-
-                    Agendar Consulta
-
-                </a>
-
-                <a href="#contato" class="btn-secondary">
-
-                    Como Chegar
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
+<dialog class="booking-dialog" aria-labelledby="booking-title">
+  <form method="dialog" class="booking-dialog-content">
+    <button class="dialog-close" type="submit" aria-label="Fechar">×</button>
+    <p class="eyebrow">Agendamento</p>
+    <h2 id="booking-title">Tempo para <em>cuidar de você.</em></h2>
+    <p class="demo-number"><small>WhatsApp · demonstração</small><strong>(43) 90000-0000</strong></p><p>O número de demonstração não recebe mensagens. O contato oficial será conectado na versão definitiva.</p>
+    <button type="submit" class="btn">Voltar ao site</button>
+  </form>
+</dialog>
 <footer class="footer">
-
-    <div class="container">
-
-        <div class="footer-top">
-
-            <!-- Logo -->
-
-            <div class="footer-brand">
-
-                <img src="img/logo-footer.png" alt="Marcella Sobieray Tricologia">
-
-                <p>
-                    Medicina especializada em Tricologia, oferecendo um atendimento humanizado e tratamentos personalizados para a saúde capilar.
-                </p>
-
-            </div>
-
-            <!-- Navegação -->
-
-            <div class="footer-column">
-
-                <h3>Navegação</h3>
-
-                <ul>
-
-                    <li><a href="#inicio">Início</a></li>
-
-                    <li><a href="#sobre">A Clínica</a></li>
-
-                    <li><a href="#tratamentos">Tratamentos</a></li>
-
-                    <li><a href="#resultados">Resultados</a></li>
-
-                    <li><a href="#depoimentos">Depoimentos</a></li>
-
-                    <li><a href="#contato">Contato</a></li>
-
-                </ul>
-
-            </div>
-
-            <!-- Contato -->
-
-            <div class="footer-column">
-
-                <h3>Contato</h3>
-
-                <ul>
-
-                    <li>
-                        <img src="img/icons/location.png" alt="">
-                        <span>R. Júlio Estrela Moreira, 1190<br>Canaã - Londrina/PR</span>
-                    </li>
-
-                    <li>
-                        <img src="img/icons/phone.png" alt="">
-                        <span>(43) XXXX-XXXX</span>
-                    </li>
-
-                    <li>
-                        <img src="img/icons/clock.png" alt="">
-                        <span>Segunda à Sexta<br>08h às 18h</span>
-                    </li>
-
-                </ul>
-
-            </div>
-
-            <!-- Redes -->
-
-            <div class="footer-column">
-
-                <h3>Redes Sociais</h3>
-
-                <div class="footer-social">
-
-                    <a href="#" aria-label="Instagram">
-
-                        <img src="img/icons/instagram.png" alt="Instagram">
-
-                    </a>
-
-                    <a href="#" aria-label="Facebook">
-
-                        <img src="img/icons/facebook.png" alt="Facebook">
-
-                    </a>
-
-                    <a href="#" aria-label="WhatsApp">
-
-                        <img src="img/icons/whatsapp.png" alt="WhatsApp">
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-
-            <p>
-
-                © 2026 Marcella Sobieray • Todos os direitos reservados.
-
-            </p>
-
-            <p>
-
-                Desenvolvido por <strong>Igor Codognoto</strong>
-
-            </p>
-
-        </div>
-
-    </div>
-
+  <div class="wrap footer-content"><a href="#inicio" class="footer-brand"><img src="assets/logo.png" alt="Marcella Sobieray — saúde capilar e tricologia" loading="lazy" width="190" height="96"></a><div class="footer-doctor">Dra. Marcella Sobieray<br>Médica · CRM-PR 56719<br><span>Londrina, PR</span></div><div class="footer-nav"><a href="#sobre">Sobre mim</a><a href="#tecnologia">Tecnologia</a><a href="#consulta">A consulta</a><a href="#resultados">Resultados</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Agendamento</a></div></div>
+  <div class="wrap footer-bottom"><span>© <span id="year">2026</span> Marcella Sobieray.</span><span>Conteúdo informativo. Não substitui consulta médica.</span><span>Desenvolvido por Igor Codognoto.</span><button class="motion-toggle" type="button" hidden aria-pressed="false">Animações</button></div>
 </footer>
-
-<script src="js/script.js"></script>
 </body>
 </html>
